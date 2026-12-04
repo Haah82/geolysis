@@ -7,7 +7,7 @@ name = "pypi"
 func-validator = "*"
 
 [dev-packages]
-pytest = "==8.4.1"
+pytest = "==9.0.3"
 pytest-cov = "==6.2.1"
 isort = "==6.0.1"
 mkdocs = "==1.6.1"
